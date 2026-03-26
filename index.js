@@ -65,11 +65,12 @@ async function forwardToGHL(email) {
     tags: ['madgum-waitlist', 'batch-002'],
   };
 
-  const res = await fetch('https://rest.gohighlevel.com/v1/contacts/', {
+  const res = await fetch('https://services.leadconnectorhq.com/contacts/', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
       'Authorization': `Bearer ${GHL_API_KEY}`,
+      'Version': '2021-07-28',
     },
     body: JSON.stringify(body),
   });
